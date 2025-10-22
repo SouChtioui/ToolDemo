@@ -1,0 +1,12 @@
+BasedOnStyle: Microsoft
+ColumnLimit: 170
+PointerAlignment: Left
+AccessModifierOffset: -4
+BreakConstructorInitializers: BeforeComma
+SpaceBeforeParens: Never
+BinPackArguments: false
+BinPackParameters: false
+BreakBeforeBinaryOperators: NonAssignment
+IncludeBlocks: Regroup
+AlwaysBreakTemplateDeclarations: Yes
+SpaceAfterTemplateKeyword: false
