@@ -1,0 +1,13 @@
+cmake_minimum_required(VERSION 3.14)
+
+add_executable(EgoVehicleTests EgoVehicleTests.cpp)
+
+# Link against the autonomy library and header-only math/Pose
+target_link_libraries(EgoVehicleTests PRIVATE
+    EgoVehicle
+    GTest::gtest_main
+)
+
+# Register the test with CTest
+include(GoogleTest)
+gtest_discover_tests(EgoVehicleTests)
