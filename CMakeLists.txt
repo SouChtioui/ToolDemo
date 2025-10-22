@@ -7,3 +7,4 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 # Add component libraries
 add_subdirectory(math)
+add_subdirectory(autonomy)
